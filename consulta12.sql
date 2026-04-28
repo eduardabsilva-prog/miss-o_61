@@ -1,0 +1,1 @@
+SELECT nome, poder FROM Itens WHERE poder > 50;
